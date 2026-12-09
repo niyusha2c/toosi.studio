@@ -167,3 +167,7 @@ a:focus-visible{outline:2px solid currentColor;outline-offset:0.25rem}
 .rows{border-top:0}
 .rows a{border-bottom:0;padding:0.5rem 0}
 @media (max-width:760px){.proj{grid-template-columns:1fr}}
+/* project page: one image, the home before/after, lined up with the description width */
+.proj{display:flex;flex-direction:column}
+.proj .fig{width:100%;max-width:75%}
+@media (max-width:760px){.proj .fig{max-width:none}}
