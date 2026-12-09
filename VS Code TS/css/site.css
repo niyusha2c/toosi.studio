@@ -171,3 +171,12 @@ a:focus-visible{outline:2px solid currentColor;outline-offset:0.25rem}
 .proj{display:flex;flex-direction:column}
 .proj .fig{width:100%;max-width:75%}
 @media (max-width:760px){.proj .fig{max-width:none}}
+/* project page: image on the left, facts and scope in a column on the right (desktop) */
+@media (min-width:761px){
+  .pbody{display:grid;grid-template-columns:minmax(0,64rem) minmax(0,1fr);column-gap:3rem;align-items:start;padding-right:var(--pad)}
+  .pbody .proj-top{grid-column:2;grid-row:1;padding:0;position:sticky;top:2rem}
+  .pbody .proj{grid-column:1;grid-row:1;padding-right:0}
+  .pbody .proj .fig{max-width:none}
+  .pbody .facts{grid-template-columns:1fr;row-gap:1.125rem}
+  .pbody .desc{max-width:none}
+}
