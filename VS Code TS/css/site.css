@@ -203,7 +203,7 @@ a:focus-visible{outline:2px solid currentColor;outline-offset:0.25rem}
   .plist .sec-body{width:26.5rem;padding-top:0}
   .plist .soon{display:none}
   /* project page: title centred above image (left) and details (right) */
-  .proj-hero{height:auto;justify-content:center;padding:8rem var(--pad) 0}
+  .proj-hero{height:auto;justify-content:center;padding:4.5rem var(--pad) 0}
   .proj-hero .page-title{font-size:2.3rem;line-height:.9;text-align:center}
   .pbody{flex:1 0 auto;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:1fr auto auto 1fr;column-gap:0;padding:2rem var(--pad) 4rem}
   .pbody .proj{display:contents}
